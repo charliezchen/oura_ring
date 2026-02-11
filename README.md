@@ -72,7 +72,7 @@ This repo includes:
 - `privacy.html`
 - `terms.html`
 
-Before publishing, replace `REPLACE_WITH_YOUR_EMAIL@example.com` in both:
+Contact email is set to `charlie.chen@nyu.edu` in:
 
 - `privacy.html`
 - `terms.html`
