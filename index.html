@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Oura Ring App Policies</title>
+    <style>
+      :root {
+        --bg: #f5f7fb;
+        --card: #ffffff;
+        --text: #1e2a3a;
+        --muted: #4f6075;
+        --accent: #0f6cbd;
+        --border: #d8e1ec;
+      }
+      body {
+        margin: 0;
+        background: radial-gradient(circle at 10% 10%, #e6eef9, var(--bg));
+        color: var(--text);
+        font-family: "Segoe UI", Tahoma, sans-serif;
+      }
+      main {
+        max-width: 760px;
+        margin: 48px auto;
+        padding: 0 16px;
+      }
+      .card {
+        background: var(--card);
+        border: 1px solid var(--border);
+        border-radius: 14px;
+        padding: 28px;
+      }
+      h1 {
+        margin-top: 0;
+      }
+      p {
+        color: var(--muted);
+      }
+      .links {
+        display: flex;
+        gap: 12px;
+        flex-wrap: wrap;
+        margin-top: 20px;
+      }
+      a {
+        display: inline-block;
+        padding: 10px 14px;
+        border-radius: 10px;
+        text-decoration: none;
+        color: #fff;
+        background: var(--accent);
+      }
+      a.secondary {
+        background: #2f3f56;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <section class="card">
+        <h1>Oura Ring Integration</h1>
+        <p>
+          This site hosts legal pages for a personal application that retrieves sleep data
+          from Oura API.
+        </p>
+        <div class="links">
+          <a href="privacy.html">Privacy Policy</a>
+          <a class="secondary" href="terms.html">Terms of Service</a>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>
